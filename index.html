@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnimeShoeMate | E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">Anime Shoe Mate</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Anime Shoe Mate</h1> 
+    <p>Your one-stop shop for everything you love.</p>
+    <button>Shop Now</button>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/29982634/2024/7/22/166ef428-c1c6-4fdf-b808-cde307301afa1721640638313-AfroJack-Men-Colourblocked-Round-Toe-Memory-Foam-Sneakers-93-1.jpg" alt="Product">
+        <h3>Product 1</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Product 1', 20)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/81LD2MXqaFL.jpg" alt="Product">
+        <h3>Product 2</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Product 2', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://i.etsystatic.com/20578377/r/il/56d0cd/6662857904/il_fullxfull.6662857904_d6rb.jpg" alt="Product">
+        <h3>Product 3</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Product 3', 25)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://giftcustom.com/wp-content/uploads/2023/06/One-Piece-Zoro-Anime-Shoes-Customized-for-Air-Force-1-2-300x300.jpg" alt="Product">
+        <h3>Product 4</h3>
+        <p>$39</p>
+        <button onclick="addToCart('Product 4', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2024/SEPTEMBER/2/ZdevATNX_7781697c0ea4435b8cbf7ad1c893d4a6.jpg" alt="Product">
+        <h3>Product 5</h3>
+        <p>$29</p>
+        <button onclick="addToCart('Product 5', 25)">Add to Cart</button>
+      </div>
+    </div>
+  
+
+    <div class="About">
+  
+      <h1> About Us </h1>
+  
+      <p>Step into style and comfort with our wide range of premium shoes. From trendy sneakers to classy formals, we’ve got the perfect pair for every occasion.</p>
+  </section>
+     </div>
+
+  <!-- Cart Popup -->
+  <div class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: $<span id="cart-total">0</span></p>
+    <button onclick="checkout()">Checkout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
